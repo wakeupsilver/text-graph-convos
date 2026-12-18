@@ -33,6 +33,8 @@ npm test           # relay tests
 
 Use `npm run watch` in a second terminal while developing.
 
+**GitHub Pages** serves this repo as stored, so the built app is committed in `live/` and the root `index.html` forwards to it. After changing the app, run `npm run build:pages` and commit `live/`. The source page is `src/index.html`. Together rooms need the relay server (npm start or a Node host); the demo and Listen work on Pages.
+
 **Phones need https** for the microphone: browsers only allow it on `https://` pages or `localhost`. Either:
 - start the server with a certificate (`HTTPS_CERT=cert.pem HTTPS_KEY=key.pem npm start`, for example one made with [mkcert](https://github.com/FiloSottile/mkcert) for your laptop's LAN address), or
 - deploy it to any Node host that serves https, or put a tunnel such as `cloudflared` or `ngrok` in front of it.
